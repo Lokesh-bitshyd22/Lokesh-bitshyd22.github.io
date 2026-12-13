@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Fragments
-date: 2026-06-04
+date: ~2025
 category: writing
 description: Aphorisms, philosophy, and notes on perception — collected over time.
 ---
@@ -9,13 +9,13 @@ Aphorisms, philosophy, and notes on perception — collected over time.*
 
 ## On Time & Struggle
 
-Time is the only solution that dissolves every problem.
-
 You can kill a pain only with pain. To understand your problem, you must feel the pain.
 
 It is meaningful only to regret about being able to regret.
 
 You worry only if you think.
+
+Time is the only solution that dissolves all your problem.
 
 -----
 
