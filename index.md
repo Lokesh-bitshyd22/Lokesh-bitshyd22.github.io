@@ -14,10 +14,8 @@ layout: default
   </p>
 </section>
 
-
 <section class="home-section">
   <h2>Recent Writing</h2>
-
   <div class="blog-list">
     {% for post in site.posts limit:4 %}
     <div class="recent-post">
