@@ -94,6 +94,8 @@ Nothing is linear.
 
 Its always the power that induces weakness.
 
+Sometimes necessary is insufficient, unnecessary is necessary.
+
 -----
 
 *— collected, revised, and left unfinished*
