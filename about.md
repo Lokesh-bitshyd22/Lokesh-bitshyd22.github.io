@@ -16,7 +16,7 @@ permalink: /about/
 
 <div class="about-body">
   <p>
-    I'm a final-year undergraduate pursuing a dual degree.
+    I'm a final-year undergraduate pursuing a dual degree in mathematics and computer science.
     My interests sit at the intersection of mathematics and theoretical computer science. 
   </p>
   <p>
@@ -31,6 +31,7 @@ permalink: /about/
       <li>Combinatorics & Graph Theory</li>
       <li>Topology </li>
       <li>Real Analysis & Measure theory</li>
+      <li>Functional Analysis</li>
       <li>Number Theory</li>
       <li>Abstract Algebra</li>
       <li>Linear Algebra</li>
@@ -42,21 +43,15 @@ permalink: /about/
       <li>Theory of Computation</li>
       <li>Logic in CS</li>
       <li>Discrete Mathematics</li>
-      <li>Algorithms & Optimization</li>
+      <li>Data structures and Algorithms</li>
+      <li>Combinatorial Optimization</li>
     </ul>
   </div>
-  <div class="skill-group">
-    <h3>Tools</h3>
-    <ul>
-      <li>Python (NumPy, JAX)</li>
-      <li>LaTeX</li>
-      <li>C</li>
-    </ul>
-  </div> 
+  
   <div class="skill-group">
     <h3>Currently Exploring</h3>
     <ul>
-      <li>Arithmetic Circuit Complexity</li>
+      <li>Algebraic Circuit Complexity</li>
       <li>Proof Complexity</li>
     </ul>
   </div>
