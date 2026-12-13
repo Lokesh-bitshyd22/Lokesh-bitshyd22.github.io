@@ -4,10 +4,6 @@ layout: default
 
 <section class="home-intro">
   <h1>Lokesh<br><em>Undergraduate Student of Mathematics & Computer Science.</em></h1>
-  <p class="tagline">
-    Final-year undergraduate in Mathematics and Computer Science at BITS Pilani, Hyderabad.
-    Interested in algebraic complexity, randomness, abstract algebra and combinatorics.
-  </p>
 </section>
 
 <section class="home-section">
@@ -18,8 +14,6 @@ layout: default
   </p>
 </section>
 
-
-</section>
 
 <section class="home-section">
   <h2>Recent Writing</h2>
