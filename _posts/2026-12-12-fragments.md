@@ -11,11 +11,11 @@ Aphorisms, philosophy, and notes on perception — collected over time.*
 
 You can kill a pain only with pain. To understand your problem, you must feel the pain.
 
-It is meaningful only to regret about being able to regret.
+It is meaningful to regret only about being able to regret.
 
 You worry only if you think.
 
-Time is the only solution that dissolves all your problem.
+Time is the only solution that dissolves all your problems.
 
 -----
 
@@ -55,7 +55,7 @@ Nothing is absolute unless something is assumed.
 
 ## On Society & Freedom
 
-Freewill is not free.
+Free will is not free.
 
 Imposing too many rules only creates chaos — like compressing a container that squeezes the volume out of it. It makes people look for loopholes rather than simply being themselves.
 
@@ -92,7 +92,7 @@ Silence is absence of noise. Not of knowledge. Not of power.
 
 Nothing is linear.
 
-Its always the power that induces weakness.
+It's always the power that induces weakness.
 
 Sometimes necessary is insufficient, unnecessary is necessary.
 
