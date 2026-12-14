@@ -78,14 +78,6 @@ permalink: /about/
     </div>
   </div>
 
-  <div class="exp-item">
-    <div class="exp-date">Jan–Nov 2025</div>
-    <div class="exp-content">
-      <h3>Research Project — Galerkin Neural Networks</h3>
-      <p class="org">BITS Pilani, Hyderabad & George Mason University</p>
-      <p>Worked with Prof. Gujji Murali Mohan Reddy and Prof. Padmanabhan Seshaiyer on neural-network-based Galerkin solvers for PDEs. Resulted in a joint publication.</p>
-    </div>
-  </div>
 
 </div>
 
