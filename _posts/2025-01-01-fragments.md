@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Fragments
-date: ~2025
+date: 
 category: writing
 description: Aphorisms, philosophy, and notes on perception — collected over time.
 ---
