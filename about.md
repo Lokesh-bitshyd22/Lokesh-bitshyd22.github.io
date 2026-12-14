@@ -87,24 +87,6 @@ permalink: /about/
     </div>
   </div>
 
-  <div class="exp-item">
-    <div class="exp-date">Jan–Apr 2026</div>
-    <div class="exp-content">
-      <h3>Study Project — Extremal Combinatorics</h3>
-      <p class="org">BITS Pilani, Hyderabad</p>
-      <p>Studied algebraic and polynomial methods in extremal combinatorics, including finite-field techniques, linear-algebraic methods, and applications of the polynomial method to combinatorial problems.</p>
-    </div>
-  </div>
-
-  <div class="exp-item">
-    <div class="exp-date">Jan–Apr 2026</div>
-    <div class="exp-content">
-      <h3>Study Project — Field Theory & Algebraic Structures</h3>
-      <p class="org">BITS Pilani, Hyderabad</p>
-      <p>Studied polynomial rings, integral domains (including Euclidean domains, principal ideal domains, and unique factorization domains), field extensions, and modules over principal ideal domains, with emphasis on algebraic structures relevant to theoretical computer science and computational complexity.</p>
-    </div>
-  </div>
-
 </div>
 
 <div class="experience-list">
