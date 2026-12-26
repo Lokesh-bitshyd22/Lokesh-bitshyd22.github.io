@@ -28,13 +28,14 @@ permalink: /about/
   <div class="skill-group">
     <h3>Mathematics</h3>
     <ul>
+      <li>Abstract Algebra</li>
+      <li>Linear Algebra</li>
       <li>Combinatorics & Graph Theory</li>
+      <li>Number Theory</li>
       <li>Topology </li>
       <li>Real Analysis & Measure theory</li>
       <li>Functional Analysis</li>
-      <li>Number Theory</li>
-      <li>Abstract Algebra</li>
-      <li>Linear Algebra</li>
+      <li>Differential Equations</li>
     </ul>
   </div>
   <div class="skill-group">
@@ -45,6 +46,7 @@ permalink: /about/
       <li>Discrete Mathematics</li>
       <li>Data structures and Algorithms</li>
       <li>Combinatorial Optimization</li>
+      <li>Algebraic Complexity Theory</li>
     </ul>
   </div>
   
