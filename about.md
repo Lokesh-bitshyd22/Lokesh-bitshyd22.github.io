@@ -35,7 +35,7 @@ permalink: /about/
       <li>Topology </li>
       <li>Real Analysis & Measure theory</li>
       <li>Functional Analysis</li>
-      <li>Differential Equations</li>
+      <li>Differential Geometry</li>
     </ul>
   </div>
   <div class="skill-group">
@@ -53,7 +53,7 @@ permalink: /about/
   <div class="skill-group">
     <h3>Currently Exploring</h3>
     <ul>
-      <li>Algebraic Circuit Complexity</li>
+      <li>Algebraic Complexity</li>
       <li>Proof Complexity</li>
     </ul>
   </div>
