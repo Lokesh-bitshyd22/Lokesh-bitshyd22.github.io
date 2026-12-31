@@ -685,3 +685,80 @@ footer .social-links a:hover {
     gap: 1rem;
   }
 }
+
+
+.fragment {
+  font-style: italic;
+  color: var(--gray-dark);
+  font-size: 1rem;
+  line-height: 1.7;
+  white-space: pre-line;
+  padding: 1rem 0;
+  border-bottom: var(--line);
+}
+
+.fragment:last-child {
+  border-bottom: none;
+}
+
+.fragment .note {
+  display: block;
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--gray-mid);
+  line-height: 1.5;
+  margin-top: 0.35rem;
+}
+
+.exp-content a {
+  color: var(--black);
+  text-underline-offset: 3px;
+}
+
+.page-name {
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.8rem;
+}
+
+.intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 2.2rem;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.intro .profile-pic {
+  width: 170px;
+  height: 170px;
+}
+
+.links {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--gray-mid);
+}
+
+.links a {
+  color: var(--black);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .intro {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .intro .profile-pic {
+    order: -1;
+    width: 140px;
+    height: 140px;
+  }
+}
