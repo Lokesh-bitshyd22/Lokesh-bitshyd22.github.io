@@ -11,7 +11,7 @@ layout: default
       My interests sit at the intersection of mathematics and theoretical computer science.
     </p>
     <div class="links">
-      <a href="{{ '/assets/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a> ·
+      <a href="{{ '/assets/Lokesh-CV-Dec31.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a> ·
       <a href="mailto:1901lokesh@gmail.com">Email</a> ·
       <a href="https://github.com/Lokesh-bitshyd22" target="_blank" rel="noopener">GitHub</a> ·
       <a href="https://linkedin.com/in/lokesh2005" target="_blank" rel="noopener">LinkedIn</a>
