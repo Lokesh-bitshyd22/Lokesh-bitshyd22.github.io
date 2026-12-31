@@ -13,16 +13,6 @@
 </head>
 <body>
 
-  <header>
-    <div class="container">
-      <nav>
-        <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>home</a>
-        <a href="{{ '/about' | relative_url }}" {% if page.url contains '/about' %}class="active"{% endif %}>about</a>
-        <a href="{{ '/blog' | relative_url }}" {% if page.url contains '/blog' %}class="active"{% endif %}>writing</a>
-      </nav>
-    </div>
-  </header>
-
   <main>
     <div class="container">
       {{ content }}
