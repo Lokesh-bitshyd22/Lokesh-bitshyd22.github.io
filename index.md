@@ -28,8 +28,8 @@ layout: default
   </p>
 </section>
 
-<!-- <div class="skills-grid">
-  <div class="skill-group">
+<div class="skills-grid">
+ <!--  <div class="skill-group">
     <h3>Mathematics</h3>
     <ul>
       <li>Abstract Algebra</li>
