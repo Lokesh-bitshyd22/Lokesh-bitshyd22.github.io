@@ -59,7 +59,6 @@ layout: default
       <li>Algebraic Complexity</li>
       <li>Proof Complexity</li>
     </ul>
-  </div>
 </div>
 
 <section class="home-section" style="margin-top: 3.5rem;">
