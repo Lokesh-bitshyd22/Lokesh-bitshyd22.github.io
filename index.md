@@ -28,7 +28,7 @@ layout: default
   </p>
 </section>
 
-<div class="skills-grid">
+<!-- <div class="skills-grid">
   <div class="skill-group">
     <h3>Mathematics</h3>
     <ul>
@@ -53,7 +53,7 @@ layout: default
       <li>Algebraic Complexity Theory</li>
     </ul>
   </div>
-  <div class="skill-group">
+  <div class="skill-group"> -->
     <h3>Currently Exploring</h3>
     <ul>
       <li>Algebraic Complexity</li>
