@@ -1,0 +1,18 @@
+# Each fragment: "text" (required) and "note" (optional, shown smaller underneath).
+# Keep the double quotes. Use \n for a line break inside a fragment.
+
+- text: "They speak of Newton’s apple, but not of the calculus he built to ask the question in the first place.\nLanguage → exploration → question → lemma → theorem → revision → collection."
+- text: "There is no fruit without a root. There is no root without a fruit."
+  note: "(Parent–child. Cause and effect. Mutation and species. Infinite recursion — and somewhere in there, the undecidability of A_TM !.)"
+- text: "Answers are all around us. Questions aren’t."
+- text: "You can’t chase without staying behind."
+  note: "(Goals are meant to be chased, not necessarily achieved. The path defines you, not the destination.)"
+- text: "Water is tasteless for a reason — otherwise we would tire of it. Everything we attach instrumental value to decays eventually."
+- text: "Nothing is absolute unless something is assumed."
+- text: "Potential is useless when it can't be kinetic. It is all about progress."
+- text: "Sometimes necessary is insufficient, unnecessary is necessary."
+- text: "Passion is not obsession and is different from a goal.\nA passion is to be followed; a goal is to be chased."
+- text: "A brilliant move followed by a careless one can still fetch a defeat."
+- text: "Strangeness is overlooked as stupidity."
+- text: "It is meaningful to regret only about being able to regret."
+- text: "Silence is absence of noise. Not of knowledge. Not of power."
