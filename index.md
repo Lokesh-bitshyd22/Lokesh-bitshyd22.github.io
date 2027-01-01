@@ -96,7 +96,7 @@ layout: default
 </section>
 
 <section class="home-section">
-  <h2>Fragments</h2>
+ <h2>A few fragments of mine <span class="hint">refresh for more</span></h2>
   <div id="fragments">
     {% for f in site.data.fragments limit:4 %}
     <p class="fragment">{{ f.text }}{% if f.note %}<span class="note">{{ f.note }}</span>{% endif %}</p>
