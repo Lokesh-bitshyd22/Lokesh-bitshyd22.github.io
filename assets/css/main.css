@@ -762,3 +762,9 @@ footer .social-links a:hover {
     height: 140px;
   }
 }
+
+.home-section h2 .hint {
+  float: right;
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
